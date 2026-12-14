@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Se usar estes notebooks, cite o livro."
+title: "Análise Técnica dos Mercados Financeiros, 4ª edição: notebooks em Python"
+type: software
+authors:
+  - family-names: Lemos
+    given-names: Flávio
+    website: "https://flaviolemoscmt.com"
+repository-code: "https://github.com/traderbrasil/livro-analise-tecnica"
+url: "https://www.traderbrasil.com/livro-analise-tecnica/"
+version: "4.0"
+keywords:
+  - análise técnica
+  - technical analysis
+  - python
+  - jupyter
+  - google colab
+  - B3
+  - Ibovespa
+preferred-citation:
+  type: book
+  title: "Análise Técnica dos Mercados Financeiros"
+  edition: "4"
+  year: 2027
+  publisher:
+    name: "Trader Brasil Editora"
+  authors:
+    - family-names: Lemos
+      given-names: Flávio
+      website: "https://flaviolemoscmt.com"
+  url: "https://www.traderbrasil.com/livros/analise-tecnica/"

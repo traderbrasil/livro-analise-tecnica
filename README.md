@@ -1,8 +1,12 @@
-# Análise Técnica dos Mercados Financeiros, 4ª edição
+# Análise Técnica dos Mercados Financeiros, 4ª edição: notebooks em Python
 
-Notebooks em Python do livro *Análise Técnica dos Mercados Financeiros*, 4ª edição, de Flávio Lemos, CMT, CFP® (Trader Brasil Editora, 2027).
+Notebooks em Python do livro [*Análise Técnica dos Mercados Financeiros*, 4ª edição](https://www.traderbrasil.com/livros/analise-tecnica/), de [Flávio Lemos, CMT, CFP®](https://flaviolemoscmt.com) (Trader Brasil Editora, 2027). São 42 laboratórios de análise técnica com dados reais da B3 e dos Estados Unidos: Dow, padrões gráficos, Fibonacci, Elliott, indicadores, volume, fôlego de mercado, sentimento, Wyckoff, SMC, Market Profile, price action, The Strat, backtest, stops e gestão de risco. Todos abrem no Google Colab, sem instalar nada.
 
-Cada capítulo do livro tem um laboratório. Os QR do livro levam ao hub, em [traderbrasil.com/livro-analise-tecnica](https://traderbrasil.com/livro-analise-tecnica/), e de lá a estes notebooks.
+Cada capítulo do livro tem um laboratório. Os QR do livro levam ao [hub do livro](https://www.traderbrasil.com/livro-analise-tecnica/), com acesso gratuito mediante cadastro, e de lá a estes notebooks.
+
+- **Livro:** [página do livro](https://www.traderbrasil.com/livros/analise-tecnica/) · [Amazon (impresso e Kindle)](https://www.amazon.com.br/dp/6597056701)
+- **Hub do livro (gratuito com cadastro):** figuras em cores, gabarito, pedidos de IA e atualizações por capítulo, em [traderbrasil.com/livro-analise-tecnica](https://www.traderbrasil.com/livro-analise-tecnica/)
+- **Autor:** [flaviolemoscmt.com](https://flaviolemoscmt.com) · ISNI [0000 0005 3198 0678](https://isni.org/isni/0000000531980678)
 
 ## Como rodar
 
@@ -19,7 +23,7 @@ jupyter lab notebooks/
 
 ## Versão do livro
 
-A versão **v4.0** é a que foi congelada na impressão do livro. Os links dos QR apontam para ela. Correções e melhorias entram depois, em versões novas, e ficam registradas na página de [errata](https://traderbrasil.com/livro-analise-tecnica/errata/) do hub.
+A versão **v4.0** é a que foi congelada na impressão do livro. Os links dos QR apontam para ela. Correções e melhorias entram depois, em versões novas, e ficam registradas na página de [errata](https://www.traderbrasil.com/livro-analise-tecnica/errata/) do hub.
 
 ## Os dados
 
@@ -88,8 +92,17 @@ O conteúdo deste repositório é educacional e informativo. Não constitui reco
 
 © 2026 Flávio Lemos e Trader Brasil Editora. O código pode ser usado e modificado para estudo pessoal. A reprodução do conteúdo do livro depende de autorização da editora.
 
+## Como citar
+
+LEMOS, Flávio. *Análise Técnica dos Mercados Financeiros*. 4. ed. Trader Brasil Editora, 2027. Notebooks disponíveis em: https://github.com/traderbrasil/livro-analise-tecnica.
+
+O arquivo [`CITATION.cff`](CITATION.cff) gera a citação pelo botão "Cite this repository" do GitHub.
+
 ## Links
 
-- Hub do livro: [traderbrasil.com/livro-analise-tecnica](https://traderbrasil.com/livro-analise-tecnica/)
+- Livro: [traderbrasil.com/livros/analise-tecnica](https://www.traderbrasil.com/livros/analise-tecnica/) · [Amazon](https://www.amazon.com.br/dp/6597056701)
+- Hub do livro (gratuito com cadastro): [traderbrasil.com/livro-analise-tecnica](https://www.traderbrasil.com/livro-analise-tecnica/)
+- Autor: [Flávio Lemos, CMT, CFP®](https://flaviolemoscmt.com) e os apps citados no livro: [flaviolemoscmt.com](https://flaviolemoscmt.com)
+- Cursos de análise técnica: [Análise Técnica Gráfica](https://www.traderbrasil.com/curso/curso-analise-tecnica-grafica.php) e [Análise Técnica Avançada](https://www.traderbrasil.com/curso/curso-analise-tecnica-avancada.php)
 - Podcast *Traders of the World*: [youtube.com/@traderbrasil](https://www.youtube.com/@traderbrasil)
 - Trader Brasil Escola de Finanças: [traderbrasil.com](https://www.traderbrasil.com/)
