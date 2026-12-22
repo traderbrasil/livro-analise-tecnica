@@ -1,10 +1,12 @@
-numpy
-pandas
-matplotlib
-yfinance
-scipy
-scikit-learn
-requests
-openpyxl
-TA-Lib
+# Bibliotecas usadas nos notebooks. Entre parênteses, a versão testada em 22/12/2026, com Python 3.13.
+# O arquivo não trava versões: o Colab já traz quase todas, e o pip instala a mais nova compatível com o seu Python.
+numpy         # (2.5.3)
+pandas        # (3.0.5)
+matplotlib    # (3.11.2)
+yfinance      # (1.8.0)
+scipy         # (1.18.1)
+scikit-learn  # (1.9.1)
+requests      # (2.34.2)
+openpyxl      # (3.1.5)
+TA-Lib        # (0.8.4)
 jupyterlab

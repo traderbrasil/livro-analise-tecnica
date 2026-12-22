@@ -1,6 +1,6 @@
 # Análise Técnica dos Mercados Financeiros, 4ª edição: notebooks em Python
 
-Notebooks em Python do livro [*Análise Técnica dos Mercados Financeiros*, 4ª edição](https://www.traderbrasil.com/livros/analise-tecnica/), de [Flávio Lemos, CMT, CFP®](https://flaviolemoscmt.com) (Trader Brasil Editora, 2027). São 42 laboratórios de análise técnica com dados reais da B3 e dos Estados Unidos: Dow, padrões gráficos, Fibonacci, Elliott, indicadores, volume, fôlego de mercado, sentimento, Wyckoff, SMC, Market Profile, price action, The Strat, backtest, stops e gestão de risco. Todos abrem no Google Colab, sem instalar nada.
+Notebooks em Python do livro [*Análise Técnica dos Mercados Financeiros*, 4ª edição](https://www.traderbrasil.com/livros/analise-tecnica/), de [Flávio Lemos, CMT, CFP®](https://flaviolemoscmt.com) (Trader Brasil Escola e Editora, 2027). São 42 laboratórios de análise técnica com dados reais da B3 e dos Estados Unidos: Dow, padrões gráficos, Fibonacci, Elliott, indicadores, volume, fôlego de mercado, sentimento, Wyckoff, SMC, Market Profile, price action, The Strat, backtest, stops e gestão de risco. Todos abrem no Google Colab, sem instalar nada.
 
 Cada capítulo do livro tem um laboratório. Os QR do livro levam ao [hub do livro](https://www.traderbrasil.com/livro-analise-tecnica/), com acesso gratuito mediante cadastro, e de lá a estes notebooks.
 
@@ -29,6 +29,7 @@ A versão **v4.0** é a que foi congelada na impressão do livro. Os links dos Q
 
 - **Cotações do Yahoo Finance e de outras fontes públicas:** este repositório não armazena nem redistribui séries históricas de terceiros. Na primeira execução, cada notebook baixa os dados na sua máquina (Yahoo Finance e, em alguns capítulos, Banco Central, FRED, CFTC, Cboe e Blockchain.com) e grava uma cópia local (`dados_capNN.pkl`), que as execuções seguintes reaproveitam. A cópia local fica fora do controle de versão (`.gitignore`).
 - Os provedores corrigem o histórico (proventos, desdobramentos), e o Yahoo só guarda alguns meses de barras intradiárias. Por isso seus números podem diferir um pouco dos do livro, que usa dados até 30/09/2026. Quando a janela do livro não está mais disponível, o notebook avisa e usa a mais recente.
+- **Contratos futuros vencidos:** o Yahoo apaga cada contrato que vence. Quando os do livro não estão mais lá (petróleo e açúcar, no Anexo II), o notebook avisa e refaz a conta com os vencimentos de hoje.
 - Se o download falhar (provedor fora do ar ou limitando pedidos), o notebook diz qual ativo não veio. Espere alguns minutos e rode a célula de novo.
 - `dados_negocios/negocios_INDZ26_20261020.csv`: os 11.457 negócios do contrato cheio de Ibovespa futuro (INDZ26) em 20/10/2026, das 9h00 às 15h18, com hora, preço, quantidade e lado do agressor. É usado na Parte 8 do notebook do Capítulo 22 (footprint e delta). No Colab, o notebook baixa o arquivo daqui sozinho.
 - `dados_futuros/`: barras de 5 minutos de WIN e WDO (série contínua), usadas por `futuros_b3.ipynb` (Capítulos 22 a 25). No Colab, o notebook baixa os arquivos daqui sozinho.
@@ -82,7 +83,7 @@ A versão **v4.0** é a que foi congelada na impressão do livro. Os links dos Q
 | Anexo III | [`anexo3_opcoes.ipynb`](notebooks/anexo3_opcoes.ipynb) | O rabo, o cachorro e a volatilidade | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/traderbrasil/livro-analise-tecnica/blob/v4.0/notebooks/anexo3_opcoes.ipynb) |
 | Anexo IV | [`anexo4_mapa.ipynb`](notebooks/anexo4_mapa.ipynb) | O mapa de estudo para o CNPI-T e o CMT | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/traderbrasil/livro-analise-tecnica/blob/v4.0/notebooks/anexo4_mapa.ipynb) |
 | Anexo V | [`anexo5_hub.ipynb`](notebooks/anexo5_hub.ipynb) | O índice do hub: notebooks, apps e episódios por capítulo | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/traderbrasil/livro-analise-tecnica/blob/v4.0/notebooks/anexo5_hub.ipynb) |
-| Apêndice | [`apendice_murphy.ipynb`](notebooks/apendice_murphy.ipynb) | Os gráficos de longo prazo ajustados pela inflação | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/traderbrasil/livro-analise-tecnica/blob/v4.0/notebooks/apendice_murphy.ipynb) |
+| Apêndice | [`apendice_murphy.ipynb`](notebooks/apendice_murphy.ipynb) | Gráficos de longo prazo e inflação: o caso brasileiro | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/traderbrasil/livro-analise-tecnica/blob/v4.0/notebooks/apendice_murphy.ipynb) |
 
 ## Aviso legal
 
@@ -90,11 +91,11 @@ O conteúdo deste repositório é educacional e informativo. Não constitui reco
 
 ## Direitos
 
-© 2026 Flávio Lemos e Trader Brasil Editora. O código pode ser usado e modificado para estudo pessoal. A reprodução do conteúdo do livro depende de autorização da editora.
+© 2026 Flávio Lemos e Trader Brasil Escola e Editora. O código pode ser usado e modificado para estudo pessoal. A reprodução do conteúdo do livro depende de autorização da editora.
 
 ## Como citar
 
-LEMOS, Flávio. *Análise Técnica dos Mercados Financeiros*. 4. ed. Trader Brasil Editora, 2027. Notebooks disponíveis em: https://github.com/traderbrasil/livro-analise-tecnica.
+LEMOS, Flávio. *Análise Técnica dos Mercados Financeiros*. 4. ed. Trader Brasil Escola e Editora, 2027. Notebooks disponíveis em: https://github.com/traderbrasil/livro-analise-tecnica.
 
 O arquivo [`CITATION.cff`](CITATION.cff) gera a citação pelo botão "Cite this repository" do GitHub.
 
